@@ -63,7 +63,7 @@ With Node.js 20.10 or later, run the following commands to compress the original
 
 ```sh
 mkdir -p compressed
-npx --yes sharp-cli@6.1.1 -i 'exports/*.png' -o compressed --palette --effort 10 --dither 0.38 -c 9
+npx --yes sharp-cli@6.1.1 -i 'exports/*.png' -o compressed --palette
 ```
 
 The `--palette` option reduces the number of colors. Compare the files in `compressed/` with the originals. Check gradients, edges and transparency, and keep the original if the output is larger.
