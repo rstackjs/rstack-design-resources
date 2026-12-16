@@ -11,4 +11,4 @@ Keep both SVGs self-contained and their text editable.
 
 1. Work on copies of both templates. Set the same version and date in each copy and leave the checked-in placeholders unchanged.
 2. Render with Geist Regular and Medium. Check spacing at full size and thumbnail size, especially when the version width changes.
-3. Export the banner at 2048 × 576 and the OG image at 1200 × 628. Save both PNGs in `rstest/` with the same version suffix. Follow the repository's naming and TinyPNG rules.
+3. Export the banner at 2048 × 576 and the OG image at 1200 × 628. Save both PNGs in `rstest/` with the same version suffix. Follow the repository's naming and compression rules.
