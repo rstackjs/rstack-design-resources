@@ -32,7 +32,7 @@ When in doubt, grep the sibling packages (`rspack/`, `rsbuild/`) for precedent b
 
 ## Image compression
 
-By default, compress new or updated PNGs locally using the [sharp-cli command in the README](./README.md#contribution).
+By default, compress new or updated PNGs locally using the [Sharp and ZopfliPNG workflow in the README](./README.md#contribution).
 
 If the user explicitly requests TinyPNG, give them the original exports and ask them to compress the files manually at [TinyPNG](https://tinypng.com/) and send back the results. Use the returned files as-is.
 
