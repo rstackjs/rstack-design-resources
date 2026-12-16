@@ -57,17 +57,17 @@ For example, the `./rspack/rspack-logo.png` can be accessed via <https://assets.
 
 ## Contribution
 
-Compress new or updated images before merging. Use [TinyPNG](https://tinypng.com/) or, for PNGs, run [sharp-cli](https://www.npmjs.com/package/sharp-cli) followed by [ZopfliPNG](https://www.npmjs.com/package/zopflipng-bin) locally.
+Compress new or updated images before merging. Use [TinyPNG](https://tinypng.com/) or, for PNGs, run [sharp-cli](https://www.npmjs.com/package/sharp-cli) and [OxiPNG](https://github.com/oxipng/oxipng) locally.
 
-Start with the original PNGs in `exports/` and empty output directories. Run these commands with Node.js 20.10 or later.
+Use Node.js 20.10 or later and install OxiPNG with `brew install oxipng` or download the [official CLI](https://github.com/oxipng/oxipng/releases). Start with the original PNGs in `exports/` and empty output directories.
 
 ```sh
 mkdir -p quantized compressed
 npx --yes sharp-cli@6.1.1 -i 'exports/*.png' -o quantized --palette
-(cd quantized && npx --yes zopflipng-bin@7.1.0 --prefix=../compressed/ ./*.png)
+oxipng --zopfli --dir compressed quantized/*.png
 ```
 
-Sharp reduces the color palette. ZopfliPNG then compresses the result without changing its pixels. Compare the files in `compressed/` with the originals. Check gradients, edges and transparency. Keep the original if the output is larger or visibly degraded.
+Sharp reduces the color palette. OxiPNG then compresses the result without changing its pixels. Compare the files in `compressed/` with the originals. Check gradients, edges and transparency. Keep the original if the output is larger or visibly degraded.
 
 ## License
 
