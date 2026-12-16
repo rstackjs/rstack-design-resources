@@ -5,4 +5,4 @@
 
 <!--- Check and mark with an "x" -->
 
-- [ ] The image has been compressed via https://tinypng.com/
+- [ ] I compressed all new or updated images with [TinyPNG](https://tinypng.com/) or, for PNGs, [sharp-cli](https://www.npmjs.com/package/sharp-cli).
