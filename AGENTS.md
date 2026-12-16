@@ -32,7 +32,9 @@ When in doubt, grep the sibling packages (`rspack/`, `rsbuild/`) for precedent b
 
 ## Image compression
 
-Compress every new or updated PNG before merging. Follow the [README compression instructions](./README.md#contribution) for TinyPNG or the local sharp-cli workflow.
+By default, compress new or updated PNGs locally using the [sharp-cli command in the README](./README.md#contribution).
+
+If the user explicitly requests TinyPNG, give them the original exports and ask them to compress the files manually at [TinyPNG](https://tinypng.com/) and send back the results. Use the returned files as-is.
 
 ## Workflow notes
 
