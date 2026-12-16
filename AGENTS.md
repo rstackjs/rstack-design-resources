@@ -30,9 +30,11 @@ Per-package top-level directories (`rspack/`, `rsbuild/`, `rspress/`, `rsdoctor/
 
 When in doubt, grep the sibling packages (`rspack/`, `rsbuild/`) for precedent before inventing a new name — they have the most history.
 
-## Mandatory: TinyPNG before merge
+## Image compression
 
-**Every added or updated PNG must be compressed via [TinyPNG](https://tinypng.com/) before the PR is merged.** This is enforced by the PR template checklist (`.github/PULL_REQUEST_TEMPLATE.md`) and is the single hard rule of the repo. Replacement-with-compressed-version PRs are routine and expected if a contributor forgets.
+By default, compress new or updated PNGs locally using the [Sharp and OxiPNG workflow in the README](./README.md#contribution).
+
+If the user explicitly requests TinyPNG, give them the original exports and ask them to compress the files manually at [TinyPNG](https://tinypng.com/) and send back the results. Use the returned files as-is.
 
 ## Workflow notes
 

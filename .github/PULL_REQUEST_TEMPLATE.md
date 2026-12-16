@@ -5,4 +5,4 @@
 
 <!--- Check and mark with an "x" -->
 
-- [ ] The image has been compressed via https://tinypng.com/
+- [ ] I compressed the new or updated images with TinyPNG or, for PNGs, the local Sharp and OxiPNG workflow.
