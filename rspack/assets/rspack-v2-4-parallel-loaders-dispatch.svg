@@ -87,7 +87,7 @@
   <g>
     <rect x="610" y="64" width="166" height="28" rx="6" fill="var(--node)" stroke="var(--border)"/>
     <circle cx="626" cy="78" r="4" fill="#64748b">
-      <animate attributeName="fill" values="#64748b;#64748b;#f59e0b;#64748b" keyTimes="0;0.74;0.82;0.96" dur="4.8s" repeatCount="indefinite"/>
+      <animate attributeName="fill" values="#64748b;#64748b;#f59e0b;#64748b;#64748b" keyTimes="0;0.74;0.82;0.96;1" dur="4.8s" repeatCount="indefinite"/>
     </circle>
     <text x="640" y="82" fill="var(--text)" class="label">Worker 1</text>
     <text x="764" y="82" text-anchor="end" fill="var(--muted)" class="badge">IDLE</text>
@@ -105,22 +105,22 @@
 
   <!-- v1 Blocked packets -->
   <circle r="5.5" fill="#fb923c">
-    <animateMotion dur="4.8s" repeatCount="indefinite" keyPoints="0;0.86;0.86;1" keyTimes="0;0.18;0.62;0.72" calcMode="linear">
+    <animateMotion dur="4.8s" repeatCount="indefinite" keyPoints="0;0.86;0.86;1;1" keyTimes="0;0.18;0.62;0.72;1" calcMode="linear">
       <mpath href="#v1-rust-to-main"/>
     </animateMotion>
     <animate attributeName="opacity" values="0;1;1;0;0" keyTimes="0;0.04;0.70;0.74;1" dur="4.8s" repeatCount="indefinite"/>
   </circle>
   <circle r="5.5" fill="#fb923c">
-    <animateMotion dur="4.8s" repeatCount="indefinite" keyPoints="0;0.72;0.72;0.86" keyTimes="0;0.26;0.68;0.82" calcMode="linear">
+    <animateMotion dur="4.8s" repeatCount="indefinite" keyPoints="0;0.72;0.72;0.86;0.86" keyTimes="0;0.26;0.68;0.82;1" calcMode="linear">
       <mpath href="#v1-rust-to-main"/>
     </animateMotion>
-    <animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0;0.12;0.16;0.84;0.90" dur="4.8s" repeatCount="indefinite"/>
+    <animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0;0.12;0.16;0.84;0.90;1" dur="4.8s" repeatCount="indefinite"/>
   </circle>
   <circle r="5.5" fill="#f59e0b">
     <animateMotion dur="4.8s" repeatCount="indefinite" keyPoints="0;0;1;1" keyTimes="0;0.68;0.82;1" calcMode="linear">
       <mpath href="#v1-main-to-w1"/>
     </animateMotion>
-    <animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0;0.67;0.69;0.82;0.85" dur="4.8s" repeatCount="indefinite"/>
+    <animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0;0.67;0.69;0.82;0.85;1" dur="4.8s" repeatCount="indefinite"/>
   </circle>
 
   <!-- ==================== BOTTOM PANEL: AFTER (2.4 v2) ==================== -->
